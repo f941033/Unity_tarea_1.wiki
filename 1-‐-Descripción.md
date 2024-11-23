@@ -2,7 +2,7 @@
 
 **[Mecánicas core](https://github.com/f941033/Unity_tarea_1/wiki/1.2-%E2%80%90-Mec%C3%A1nicas-core)**
 
-**Mecánicas secundarias**
+**[Mecánicas secundarias](https://github.com/f941033/Unity_tarea_1/wiki/Mec%C3%A1nicas-secundarias)**
 
 **Pilares del juego**
 
