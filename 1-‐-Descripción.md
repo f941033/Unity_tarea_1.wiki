@@ -1,5 +1,7 @@
 **Propósito del juego**
+
 **Mecánicas core**
+
 **Mecánicas secundarias**
 
 **Pilares del juego**
