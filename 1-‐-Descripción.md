@@ -4,7 +4,7 @@
 
 **[Mecánicas secundarias](https://github.com/f941033/Unity_tarea_1/wiki/Mec%C3%A1nicas-secundarias)**
 
-**Pilares del juego**
+**[Pilares del juego](https://github.com/f941033/Unity_tarea_1/wiki/Pilares-del-juego)**
 
 **Géneros del juego**
 
