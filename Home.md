@@ -1,6 +1,6 @@
-**[Descripción](https://github.com/f941033/Unity_tarea_1/wiki/1-%E2%80%90-Hoja-de-producto)**
+**[Descripción](https://github.com/f941033/Unity_tarea_1/wiki/1-%E2%80%90-Descripci%C3%B3n)**
 
-**[Mundo del juego](https://github.com/f941033/Unity_tarea_1/wiki/2-%E2%80%90-Estilo-visual)**
+**[Mundo del juego](https://github.com/f941033/Unity_tarea_1/wiki/1.1-%E2%80%90-Prop%C3%B3sito-del-juego)**
 
 **Mecánicas**
 
