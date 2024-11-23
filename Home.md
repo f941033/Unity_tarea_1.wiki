@@ -1,1 +1,19 @@
-Welcome to the Unity_tarea_1 wiki!
+**Hoja de producto**
+
+**Estilo visual**
+
+**Mecánicas**
+
+**Cámara**
+
+**Controles**
+
+**Character**
+
+**Props**
+
+**Menús y HUD**
+
+**Narrativa**
+
+**Audio**
