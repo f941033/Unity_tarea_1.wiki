@@ -1,4 +1,3 @@
-# GDD
 **Hoja de producto**
 
 **Estilo visual**
