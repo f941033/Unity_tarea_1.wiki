@@ -1,1 +1,1 @@
-asdfasdffa
+Prongs es un pequeño asteroide habitado por unos pequeños seres en peligro de extinción constante llamados Migs.
